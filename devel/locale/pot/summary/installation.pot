@@ -1,14 +1,14 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: The rustup book\n"
-"POT-Creation-Date: 2026-04-18T16:04:52Z\n"
+"POT-Creation-Date: 2026-12-08T20:06:04Z\n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: \n"
+"Language: en\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: en\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #: src/installation/index.md:1
@@ -115,7 +115,7 @@ msgstr ""
 
 #: src/installation/index.md:94
 msgid ""
-"**Note**: you may need to restart your shell in order for the changes to "
+"\\[!NOTE\\] You may need to restart your shell in order for the changes to "
 "take effect."
 msgstr ""
 
@@ -133,4 +133,15 @@ msgstr ""
 msgid ""
 "In Xonsh you can reuse Fish completion by installing [xontrib-fish-completer]"
 "(https://github.com/xonsh/xontrib-fish-completer)."
+msgstr ""
+
+#: src/installation/index.md:106
+msgid "Cargo"
+msgstr ""
+
+#: src/installation/index.md:108
+msgid ""
+"Rustup can also generate completion scripts for `cargo`. These scripts "
+"source the Cargo completion script distributed with your default toolchain. "
+"Cargo completions are currently supported for Bash and Zsh."
 msgstr ""
