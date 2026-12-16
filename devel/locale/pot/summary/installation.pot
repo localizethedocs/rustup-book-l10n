@@ -1,14 +1,14 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: The rustup book\n"
-"POT-Creation-Date: 2026-04-18T16:04:52Z\n"
+"POT-Creation-Date: 2026-12-16T03:34:08Z\n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: \n"
+"Language: en\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: en\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #: src/installation/index.md:1
@@ -103,34 +103,9 @@ msgid ""
 msgstr ""
 
 #: src/installation/index.md:68
-msgid "Enable tab completion for Bash, Fish, Zsh, or PowerShell"
+msgid "Enable tab completions"
 msgstr ""
 
 #: src/installation/index.md:70
-msgid ""
-"`rustup` now supports generating completion scripts for Bash, Fish, Zsh, and "
-"PowerShell. See `rustup help completions` for full details, but the gist is "
-"as simple as using one of the following:"
-msgstr ""
-
-#: src/installation/index.md:94
-msgid ""
-"**Note**: you may need to restart your shell in order for the changes to "
-"take effect."
-msgstr ""
-
-#: src/installation/index.md:97
-msgid ""
-"For `zsh`, you must then add the following line in your `~/.zshrc` before "
-"`compinit`:"
-msgstr ""
-
-#: src/installation/index.md:101
-msgid "~/.zfunc"
-msgstr ""
-
-#: src/installation/index.md:104
-msgid ""
-"In Xonsh you can reuse Fish completion by installing [xontrib-fish-completer]"
-"(https://github.com/xonsh/xontrib-fish-completer)."
+msgid "See [_Shell completions_](shell-completions.md) for more information."
 msgstr ""
