@@ -37,9 +37,9 @@
     "branch" : "stable",
     "commit" : 
     {
-      "date" : "2026-03-05 06:31:28 +0000",
-      "hash" : "28d1352dbcb436d3111c3594b9e1588e94950464",
-      "title" : "chore(deps): update `aws-lc-rs` and `aws-lc-sys`"
+      "date" : "2026-12-15 15:44:28 +0100",
+      "hash" : "373310ae71a2ec150a7f14f039c244fbfec90cb3",
+      "title" : "docs(CHANGELOG): mentions MSVC ARM64 auto-install backport"
     }
   },
   "type" : "branch",
